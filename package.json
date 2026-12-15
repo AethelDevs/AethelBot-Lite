@@ -1,0 +1,40 @@
+{
+  "name": "aethelbot-lite",
+  "version": "2.0.0",
+  "description": "Bot oficial de Discord de AethelDevs (discord.js + TypeScript)",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "build": "tsc",
+    "start": "node --env-file=.env dist/index.js",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "discord.js",
+    "typescript"
+  ],
+  "author": "AethelDevs",
+  "license": "MIT",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
