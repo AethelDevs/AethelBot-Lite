@@ -193,7 +193,7 @@ export async function execute(
  </thead>
  <tbody>
    <tr>
-     <td align="center"><code>ready</code></td>
+     <td align="center"><code>onReady</code></td>
      <td align="center">Ejecuta las acciones de inicialización cuando el cliente está listo.</td>
    </tr>
    <tr>
