@@ -73,12 +73,12 @@ src/
 │   └── rules.ts
 │
 ├── events/
-│   ├── ready.ts
+│   ├── onReady.ts
 │   ├── interactionCreate.ts
 │   └── guildMemberAdd.ts
 │
 ├── features/
-│   └── roles.ts
+│   └── roles.ts (Por Inplementar)
 │
 ├── config.ts
 └── index.ts
