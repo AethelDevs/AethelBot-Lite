@@ -1,6 +1,6 @@
 {
   "name": "aethelbot-lite",
-  "version": "2.0.0",
+  "version": "v0.1",
   "description": "Bot oficial de Discord de AethelDevs (discord.js + TypeScript)",
   "main": "dist/index.js",
   "scripts": {
