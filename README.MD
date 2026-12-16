@@ -1,14 +1,29 @@
 # AethelBot Lite
 
-\<p align="center">
-&#x20; \<img src="images/banner.png" alt="AethelBot Lite Banner" width="100%" />
-\</p>
+<p align="center">
+  <img src="images/banner.png" alt="AethelBot Lite Banner" width="100%" />
+</p>
 
-\<p align="center">   \<strong>Un bot de Discord modular, ligero y extensible.\</strong>   \<br />   Desarrollado con TypeScript y Discord.js como demostración de arquitectura modular e integración con la API de Discord. \</p>
+<p align="center">
+  <strong>Un bot de Discord modular, ligero y extensible.</strong>
+  <br />
+  Desarrollado con TypeScript y Discord.js como demostración de arquitectura modular e integración con la API de Discord.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord.js" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js" />   \<img src="[https://img.shields.io/badge/Proyecto-Demo-64748b?style=for-the-badge](https://img.shields.io/badge/Proyecto-Demo-64748b?style=for-the-badge)" alt="Demo" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Proyecto-Demo-64748b?style=for-the-badge" alt="Demo" />
+</p>
 
-\<p align="center">   \<a href="#-introducción">Introducción\</a> •   \<a href="#-características">Características\</a> •   \<a href="#-arquitectura">Arquitectura\</a> •   \<a href="#-comandos">Comandos\</a> •   \<a href="#-instalación">Instalación\</a> \</p>
+<p align="center">
+  <a href="#-introducción">Introducción</a> •
+  <a href="#-características">Características</a> •
+  <a href="#-arquitectura">Arquitectura</a> •
+  <a href="#-comandos">Comandos</a> •
+  <a href="#-instalación">Instalación</a>
+</p>
 
 ---
 
@@ -33,13 +48,13 @@ El objetivo es proporcionar una base ligera, comprensible y extensible que permi
 
 ## Tecnologías
 
-| Tecnología | Utilización                            |
-| ---------- | -------------------------------------- |
-| TypeScript | Lenguaje principal.                    |
-| Node.js    | Entorno de ejecución.                  |
-| Discord.js | Integración con Discord.               |
-| REST API   | Registro y sincronización de comandos. |
-| pnpm       | Gestión de dependencias.               |
+| Tecnología | Utilización |
+| ---------- | ------ |
+| TypeScript | Lenguaje principal. |
+| Node.js | Entorno de ejecución. |
+| Discord.js | Integración con Discord. |
+| REST API | Registro y sincronización de comandos. |
+| pnpm | Gestión de dependencias. |
 
 ## Arquitectura
 
@@ -66,13 +81,13 @@ src/
 
 ### Componentes principales
 
-| Directorio / Archivo | Responsabilidad                                        |
-| -------------------- | ------------------------------------------------------ |
-| `commands/`          | Definición y ejecución de comandos slash.              |
-| `events/`            | Controladores de eventos de Discord.                   |
-| `features/`          | Implementación de funcionalidades adicionales.         |
-| `config.ts`          | Gestión de la configuración.                           |
-| `index.ts`           | Inicialización de la aplicación y registro de eventos. |
+| Directorio / Archivo | Responsabilidad |
+| -------------------- | ------ |
+| `commands/` | Definición y ejecución de comandos slash. |
+| `events/` | Controladores de eventos de Discord. |
+| `features/` | Implementación de funcionalidades adicionales. |
+| `config.ts` | Gestión de la configuración. |
+| `index.ts` | Inicialización de la aplicación y registro de eventos. |
 
 ### Sistema de comandos dinámicos
 
@@ -96,21 +111,21 @@ Este enfoque facilita la incorporación de nuevos comandos y mantiene el sistema
 
 ## Comandos disponibles
 
-| Comando  | Descripción                              |
-| -------- | ---------------------------------------- |
-| `/info`  | Muestra información básica del servidor. |
-| `/ping`  | Comprueba la latencia del bot.           |
-| `/rules` | Presenta las normas del servidor.        |
+| Comando | Descripción |
+| -------- | ------ |
+| `/info` | Muestra información básica del servidor. |
+| `/ping` | Comprueba la latencia del bot. |
+| `/rules` | Presenta las normas del servidor. |
 
 ## Sistema de eventos
 
 Los eventos se encuentran separados del punto de entrada para facilitar su mantenimiento y evolución.
 
-| Evento              | Función                                                              |
-| ------------------- | -------------------------------------------------------------------- |
-| `ready`             | Ejecuta las acciones de inicialización cuando el cliente está listo. |
-| `interactionCreate` | Procesa comandos slash y botones interactivos.                       |
-| `guildMemberAdd`    | Gestiona la entrada de nuevos miembros.                              |
+| Evento | Función |
+| ------------------- | ------ |
+| `ready` | Ejecuta las acciones de inicialización cuando el cliente está listo. |
+| `interactionCreate` | Procesa comandos slash y botones interactivos. |
+| `guildMemberAdd` | Gestiona la entrada de nuevos miembros. |
 
 ## Capturas de pantalla
 
@@ -118,33 +133,33 @@ Una muestra visual de las funcionalidades implementadas en AethelBot Lite.
 
 ### Perfil del bot
 
-\<p align="center">
-&#x20; \<img src="bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
-\</p>
+<p align="center">
+  <img src="bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
+</p>
 
 ### Información del servidor
 
-\<p align="center">
-&#x20; \<img src="images/info_command.png" alt="Comando de información del servidor" width="85%" />
-\</p>
+<p align="center">
+  <img src="images/info_command.png" alt="Comando de información del servidor" width="85%" />
+</p>
 
 ### Normas del servidor
 
-\<p align="center">
-&#x20; \<img src="images/rules_command.png" alt="Comando de normas" width="85%" />
-\</p>
+<p align="center">
+  <img src="images/rules_command.png" alt="Comando de normas" width="85%" />
+</p>
 
 ### Comprobación de latencia
 
-\<p align="center">
-&#x20; \<img src="images/ping_command.png" alt="Comando de latencia" width="85%" />
-\</p>
+<p align="center">
+  <img src="images/ping_command.png" alt="Comando de latencia" width="85%" />
+</p>
 
 ### Sistema de bienvenida
 
-\<p align="center">
-&#x20; \<img src="welcome_event.png" alt="Evento de bienvenida" width="85%" />
-\</p>
+<p align="center">
+  <img src="welcome_event.png" alt="Evento de bienvenida" width="85%" />
+</p>
 
 ## Instalación y configuración
 
@@ -220,18 +235,18 @@ Este proyecto funciona como un entorno de demostración para explorar y aplicar 
 
 A través de proyectos como AethelBot Lite, exploramos soluciones técnicas, desarrollamos herramientas y experimentamos con diferentes tecnologías y enfoques de ingeniería de software.
 
-\<p align="center">
-&#x20; \<strong>AETHELDEVS\</strong>
-&#x20; \<br />
-&#x20; DEVELOPMENT • SYSTEMS • AUTOMATION
-&#x20; \<br />\<br />
-&#x20; \<a href="[https://github.com/AethelDevs](https://github.com/AethelDevs)">GitHub\</a>
-\</p>
+<p align="center">
+  <strong>AETHELDEVS</strong>
+  <br />
+  DEVELOPMENT • SYSTEMS • AUTOMATION
+  <br /><br />
+  <a href="https://github.com/AethelDevs">GitHub</a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; Desarrollado por \<strong>AethelDevs\</strong>.
-&#x20; \<br />
-&#x20; \<sub>Construido para aprender, experimentar y evolucionar.\</sub>
-\</p>
+<p align="center">
+  Desarrollado por <strong>AethelDevs</strong>.
+  <br />
+  <sub>Construido para aprender, experimentar y evolucionar.</sub>
+</p>
