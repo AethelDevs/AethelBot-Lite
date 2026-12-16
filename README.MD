@@ -1,64 +1,69 @@
-# AethelBot Lite
+<p align="center">
+ <img src="docs/banner.png" alt="AethelBot Lite Banner" width="100%" />
+</p>
+
+<h1 align="center">AethelBot Lite</h1>
 
 <p align="center">
-  <img src="docs/banner.png" alt="AethelBot Lite Banner" width="100%" />
+ <strong>Un bot de Discord modular, ligero y extensible.</strong>
+ <br />
+ Desarrollado con TypeScript y Discord.js como demostración de arquitectura modular e integración con la API de Discord.
 </p>
 
 <p align="center">
-  <strong>Un bot de Discord modular, ligero y extensible.</strong>
-  <br />
-  Desarrollado con TypeScript y Discord.js como demostración de arquitectura modular e integración con la API de Discord.
+ <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+ <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
+ <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+ <img src="https://img.shields.io/badge/Proyecto-Demo-64748b?style=for-the-badge" alt="Demo" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Proyecto-Demo-64748b?style=for-the-badge" alt="Demo" />
-</p>
-
-<p align="center">
-  <a href="#-introducción">Introducción</a> •
-  <a href="#-características">Características</a> •
-  <a href="#-arquitectura">Arquitectura</a> •
-  <a href="#-comandos">Comandos</a> •
-  <a href="#-instalación">Instalación</a>
+ <a href="#introducción">Introducción</a> •
+ <a href="#características">Características</a> •
+ <a href="#arquitectura">Arquitectura</a> •
+ <a href="#comandos-disponibles">Comandos</a> •
+ <a href="#instalación-y-configuración">Instalación</a>
 </p>
 
 ---
 
-## Introducción
+<h2 align="center">Introducción</h2>
 
-**AethelBot Lite** es un proyecto de demostración desarrollado bajo **AethelDevs**, orientado a explorar prácticas de desarrollo de bots para Discord mediante una arquitectura modular.
+<p align="center">
+ <strong>AethelBot Lite</strong> es un proyecto de demostración desarrollado bajo <strong>AethelDevs</strong>, orientado a explorar prácticas de desarrollo de bots para Discord mediante una arquitectura modular.
+ <br /><br />
+ Su implementación utiliza TypeScript y Discord.js para gestionar comandos slash, eventos e interacciones, manteniendo cada responsabilidad organizada en módulos independientes.
+ <br /><br />
+ El objetivo es proporcionar una base ligera, comprensible y extensible que permita experimentar con diferentes funcionalidades de Discord sin concentrar toda la lógica de la aplicación en un único archivo.
+</p>
 
-Su implementación utiliza TypeScript y Discord.js para gestionar comandos slash, eventos e interacciones, manteniendo cada responsabilidad organizada en módulos independientes.
+<h2 align="center">Características</h2>
 
-El objetivo es proporcionar una base ligera, comprensible y extensible que permita experimentar con diferentes funcionalidades de Discord sin concentrar toda la lógica de la aplicación en un único archivo.
+<p align="center">   <strong>Carga dinámica de comandos</strong>   <br />   Descubrimiento automático de módulos desde el directorio de comandos.   <br /><br />   <strong>Comandos slash</strong>   <br />   Integración con el sistema de comandos de aplicaciones de Discord.   <br /><br />   <strong>Sincronización automática</strong>   <br />   Publicación de los comandos cargados en el servidor configurado.   <br /><br />   <strong>Arquitectura modular</strong>   <br />   Separación de comandos, eventos y funcionalidades.   <br /><br />   <strong>Gestión de interacciones</strong>   <br />   Procesamiento centralizado de comandos y botones.   <br /><br />   <strong>Sistema de roles</strong>   <br />   Interacción mediante botones para gestionar asignaciones de roles.   <br /><br />   <strong>Eventos de servidor</strong>   <br />   Gestión de inicialización y entrada de nuevos miembros.   <br /><br />   <strong>Manejo de errores</strong>   <br />   Control de excepciones durante la ejecución de comandos e interacciones. </p>
 
-## Características
+<h2 align="center">Tecnologías</h2>
 
-- **Carga dinámica de comandos:** descubrimiento automático de módulos desde el directorio de comandos.
-- **Comandos slash:** integración con el sistema de comandos de aplicaciones de Discord.
-- **Sincronización automática:** publicación de los comandos cargados en el servidor configurado.
-- **Arquitectura modular:** separación de comandos, eventos y funcionalidades.
-- **Gestión de interacciones:** procesamiento centralizado de comandos y botones.
-- **Sistema de roles:** interacción mediante botones para gestionar asignaciones de roles.
-- **Eventos de servidor:** gestión de inicialización y entrada de nuevos miembros.
-- **Manejo de errores:** control de excepciones durante la ejecución de comandos e interacciones.
+<p align="center">
+ <strong>TypeScript</strong> · Lenguaje principal.
+ <br />
+ <strong>Node.js</strong> · Entorno de ejecución.
+ <br />
+ <strong>Discord.js</strong> · Integración con Discord.
+ <br />
+ <strong>REST API</strong> · Registro y sincronización de comandos.
+ <br />
+ <strong>pnpm</strong> · Gestión de dependencias.
+</p>
 
-## Tecnologías
+<h2 align="center">Arquitectura</h2>
 
-| Tecnología | Utilización |
-| ---------- | ------ |
-| TypeScript | Lenguaje principal. |
-| Node.js | Entorno de ejecución. |
-| Discord.js | Integración con Discord. |
-| REST API | Registro y sincronización de comandos. |
-| pnpm | Gestión de dependencias. |
+<p align="center">
+ AethelBot Lite utiliza una organización modular para mantener separadas las responsabilidades de cada componente.
+</p>
 
-## Arquitectura
-
-AethelBot Lite utiliza una organización modular para mantener separadas las responsabilidades de cada componente.
+<table align="center">
+<tr>
+<td>
 
 ```text
 src/
@@ -79,21 +84,54 @@ src/
 └── index.ts
 ```
 
-### Componentes principales
+</td>
+</tr>
+</table>
 
-| Directorio / Archivo | Responsabilidad |
-| -------------------- | ------ |
-| `commands/` | Definición y ejecución de comandos slash. |
-| `events/` | Controladores de eventos de Discord. |
-| `features/` | Implementación de funcionalidades adicionales. |
-| `config.ts` | Gestión de la configuración. |
-| `index.ts` | Inicialización de la aplicación y registro de eventos. |
+<h3 align="center">Componentes principales</h3>
 
-### Sistema de comandos dinámicos
+<table align="center">
+ <thead>
+   <tr>
+     <th align="center">Directorio / Archivo</th>
+     <th align="center">Responsabilidad</th>
+   </tr>
+ </thead>
+ <tbody>
+   <tr>
+     <td align="center"><code>commands/</code></td>
+     <td align="center">Definición y ejecución de comandos slash.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>events/</code></td>
+     <td align="center">Controladores de eventos de Discord.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>features/</code></td>
+     <td align="center">Implementación de funcionalidades adicionales.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>config.ts</code></td>
+     <td align="center">Gestión de la configuración.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>index.ts</code></td>
+     <td align="center">Inicialización de la aplicación y registro de eventos.</td>
+   </tr>
+ </tbody>
+</table>
 
-El cargador de comandos permite descubrir e importar automáticamente los módulos disponibles, evitando la necesidad de registrar manualmente cada comando en el controlador de interacciones.
+<h3 align="center">Sistema de comandos dinámicos</h3>
 
-Cada comando mantiene una estructura independiente con su definición y su función de ejecución.
+<p align="center">
+ El cargador de comandos permite descubrir e importar automáticamente los módulos disponibles, evitando la necesidad de registrar manualmente cada comando en el controlador de interacciones.
+ <br /><br />
+ Cada comando mantiene una estructura independiente con su definición y su función de ejecución.
+</p>
+
+<table align="center">
+<tr>
+<td>
 
 ```ts
 export const data = new SlashCommandBuilder()
@@ -107,70 +145,123 @@ export async function execute(
 }
 ```
 
-Este enfoque facilita la incorporación de nuevos comandos y mantiene el sistema preparado para futuras ampliaciones.
-
-## Comandos disponibles
-
-| Comando | Descripción |
-| -------- | ------ |
-| `/info` | Muestra información básica del servidor. |
-| `/ping` | Comprueba la latencia del bot. |
-| `/rules` | Presenta las normas del servidor. |
-
-## Sistema de eventos
-
-Los eventos se encuentran separados del punto de entrada para facilitar su mantenimiento y evolución.
-
-| Evento | Función |
-| ------------------- | ------ |
-| `ready` | Ejecuta las acciones de inicialización cuando el cliente está listo. |
-| `interactionCreate` | Procesa comandos slash y botones interactivos. |
-| `guildMemberAdd` | Gestiona la entrada de nuevos miembros. |
-
-## Capturas de pantalla
-
-Una muestra visual de las funcionalidades implementadas en AethelBot Lite.
-
-### Perfil del bot
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="docs/bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
+ Este enfoque facilita la incorporación de nuevos comandos y mantiene el sistema preparado para futuras ampliaciones.
 </p>
 
-### Información del servidor
+<h2 align="center">Comandos disponibles</h2>
+
+<table align="center">
+ <thead>
+   <tr>
+     <th align="center">Comando</th>
+     <th align="center">Descripción</th>
+   </tr>
+ </thead>
+ <tbody>
+   <tr>
+     <td align="center"><code>/info</code></td>
+     <td align="center">Muestra información básica del servidor.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>/ping</code></td>
+     <td align="center">Comprueba la latencia del bot.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>/rules</code></td>
+     <td align="center">Presenta las normas del servidor.</td>
+   </tr>
+ </tbody>
+</table>
+
+<h2 align="center">Sistema de eventos</h2>
 
 <p align="center">
-  <img src="docs/info_command.png" alt="Comando de información del servidor" width="85%" />
+ Los eventos se encuentran separados del punto de entrada para facilitar su mantenimiento y evolución.
 </p>
 
-### Normas del servidor
+<table align="center">
+ <thead>
+   <tr>
+     <th align="center">Evento</th>
+     <th align="center">Función</th>
+   </tr>
+ </thead>
+ <tbody>
+   <tr>
+     <td align="center"><code>ready</code></td>
+     <td align="center">Ejecuta las acciones de inicialización cuando el cliente está listo.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>interactionCreate</code></td>
+     <td align="center">Procesa comandos slash y botones interactivos.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>guildMemberAdd</code></td>
+     <td align="center">Gestiona la entrada de nuevos miembros.</td>
+   </tr>
+ </tbody>
+</table>
+
+<h2 align="center">Capturas de pantalla</h2>
 
 <p align="center">
-  <img src="docs/rules_command.png" alt="Comando de normas" width="85%" />
+ Una muestra visual de las funcionalidades implementadas en AethelBot Lite.
 </p>
 
-### Comprobación de latencia
+<h3 align="center">Perfil del bot</h3>
 
 <p align="center">
-  <img src="docs/ping_command.png" alt="Comando de latencia" width="85%" />
+ <img src="docs/bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
 </p>
 
-### Sistema de bienvenida
+<h3 align="center">Información del servidor</h3>
 
 <p align="center">
-  <img src="docs/welcome_event.png" alt="Evento de bienvenida" width="85%" />
+ <img src="docs/info_command.png" alt="Comando de información del servidor" width="85%" />
 </p>
 
-## Instalación y configuración
+<h3 align="center">Normas del servidor</h3>
 
-### Requisitos previos
+<p align="center">
+ <img src="docs/rules_command.png" alt="Comando de normas" width="85%" />
+</p>
 
-- Node.js.
-- pnpm o npm.
-- Una aplicación de Discord con un bot configurado.
-- Un servidor de Discord donde puedas gestionar comandos de aplicaciones.
+<h3 align="center">Comprobación de latencia</h3>
 
-### 1. Clonar el repositorio
+<p align="center">
+ <img src="docs/ping_command.png" alt="Comando de latencia" width="85%" />
+</p>
+
+<h3 align="center">Sistema de bienvenida</h3>
+
+<p align="center">
+ <img src="docs/welcome_event.png" alt="Evento de bienvenida" width="85%" />
+</p>
+
+<h2 align="center">Instalación y configuración</h2>
+
+<h3 align="center">Requisitos previos</h3>
+
+<p align="center">
+ Node.js
+ <br />
+ pnpm o npm
+ <br />
+ Una aplicación de Discord con un bot configurado
+ <br />
+ Un servidor de Discord donde puedas gestionar comandos de aplicaciones
+</p>
+
+<h3 align="center">1. Clonar el repositorio</h3>
+
+<table align="center">
+<tr>
+<td>
 
 ```bash
 git clone https://github.com/AethelDevs/AethelBot-Lite.git
@@ -178,75 +269,128 @@ git clone https://github.com/AethelDevs/AethelBot-Lite.git
 cd AethelBot-Lite
 ```
 
-### 2. Instalar dependencias
+</td>
+</tr>
+</table>
+
+<h3 align="center">2. Instalar dependencias</h3>
+
+<table align="center">
+<tr>
+<td>
 
 ```bash
 pnpm install
 ```
 
-También puedes utilizar npm:
+</td>
+</tr>
+</table>
+
+<p align="center">También puedes utilizar npm:</p>
+
+<table align="center">
+<tr>
+<td>
 
 ```bash
 npm install
 ```
 
-### 3. Configurar el entorno
+</td>
+</tr>
+</table>
 
-Crea un archivo `.env` en la raíz del proyecto y proporciona las variables requeridas por `src/config.ts`.
+<h3 align="center">3. Configurar el entorno</h3>
 
-Se necesita configurar:
+<p align="center">
+ Crea un archivo <code>.env</code> en la raíz del proyecto y proporciona las variables requeridas por <code>src/config.ts</code>.
+ <br /><br />
+ <strong>Variables necesarias:</strong>
+ <br />
+ Token de autenticación del bot.
+ <br />
+ ID del servidor de Discord.
+ <br /><br />
+ <strong>Seguridad:</strong> el archivo <code>.env</code> contiene credenciales privadas. No debe incluirse en los commits ni publicarse en el repositorio.
+</p>
 
-- El token de autenticación del bot.
-- El ID del servidor de Discord.
+<h3 align="center">4. Ejecutar en desarrollo</h3>
 
-**Seguridad:** el archivo `.env` contiene credenciales privadas. No debe incluirse en los commits ni publicarse en el repositorio.
+<p align="center">
+ Utiliza el script de desarrollo definido en <code>package.json</code>.
+</p>
 
-### 4. Ejecutar en desarrollo
-
-Utiliza el script de desarrollo definido en `package.json`.
+<table align="center">
+<tr>
+<td>
 
 ```bash
 pnpm dev
 ```
 
-### 5. Compilar el proyecto
+</td>
+</tr>
+</table>
+
+<h3 align="center">5. Compilar el proyecto</h3>
+
+<table align="center">
+<tr>
+<td>
 
 ```bash
 pnpm build
 ```
 
-Para producción, ejecuta el archivo compilado mediante el script correspondiente de `package.json`.
-
-## Objetivos de desarrollo
-
-Este proyecto funciona como un entorno de demostración para explorar y aplicar conceptos como:
-
-- Arquitectura modular y separación de responsabilidades.
-- Desarrollo de aplicaciones con TypeScript.
-- Programación orientada a eventos.
-- Integración con APIs externas.
-- Gestión de interacciones de Discord.
-- Automatización del registro de comandos.
-- Organización y mantenimiento de proyectos.
-
-## Sobre AethelDevs
-
-**AethelDevs** es una iniciativa independiente enfocada en el desarrollo de software, sistemas y automatización.
-
-A través de proyectos como AethelBot Lite, exploramos soluciones técnicas, desarrollamos herramientas y experimentamos con diferentes tecnologías y enfoques de ingeniería de software.
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <strong>AETHELDEVS</strong>
-  <br />
-  DEVELOPMENT • SYSTEMS • AUTOMATION
-  <br /><br />
-  <a href="https://github.com/AethelDevs">GitHub</a>
+ Para producción, ejecuta el archivo compilado mediante el script correspondiente de <code>package.json</code>.
+</p>
+
+<h2 align="center">Objetivos de desarrollo</h2>
+
+<p align="center">
+ Este proyecto funciona como un entorno de demostración para explorar y aplicar conceptos como:
+ <br /><br />
+ Arquitectura modular y separación de responsabilidades.
+ <br />
+ Desarrollo de aplicaciones con TypeScript.
+ <br />
+ Programación orientada a eventos.
+ <br />
+ Integración con APIs externas.
+ <br />
+ Gestión de interacciones de Discord.
+ <br />
+ Automatización del registro de comandos.
+ <br />
+ Organización y mantenimiento de proyectos.
+</p>
+
+<h2 align="center">Sobre AethelDevs</h2>
+
+<p align="center">
+ <strong>AethelDevs</strong> es una iniciativa independiente enfocada en el desarrollo de software, sistemas y automatización.
+ <br /><br />
+ A través de proyectos como AethelBot Lite, exploramos soluciones técnicas, desarrollamos herramientas y experimentamos con diferentes tecnologías y enfoques de ingeniería de software.
+</p>
+
+<p align="center">
+ <strong>AETHELDEVS</strong>
+ <br />
+ DEVELOPMENT • SYSTEMS • AUTOMATION
+ <br /><br />
+ <a href="https://github.com/AethelDevs">GitHub</a>
 </p>
 
 ---
 
 <p align="center">
-  Desarrollado por <strong>AethelDevs</strong>.
-  <br />
-  <sub>Construido para aprender, experimentar y evolucionar.</sub>
+ Desarrollado por <strong>AethelDevs</strong>.
+ <br />
+ <sub>Construido para aprender, experimentar y evolucionar.</sub>
 </p>
