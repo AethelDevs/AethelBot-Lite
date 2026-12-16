@@ -1,7 +1,7 @@
 # AethelBot Lite
 
 <p align="center">
-  <img src="images/banner.png" alt="AethelBot Lite Banner" width="100%" />
+  <img src="docs/banner.png" alt="AethelBot Lite Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -134,31 +134,31 @@ Una muestra visual de las funcionalidades implementadas en AethelBot Lite.
 ### Perfil del bot
 
 <p align="center">
-  <img src="bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
+  <img src="docs/bot_profile.png" alt="Perfil de AethelBot Lite" width="85%" />
 </p>
 
 ### Información del servidor
 
 <p align="center">
-  <img src="images/info_command.png" alt="Comando de información del servidor" width="85%" />
+  <img src="docs/info_command.png" alt="Comando de información del servidor" width="85%" />
 </p>
 
 ### Normas del servidor
 
 <p align="center">
-  <img src="images/rules_command.png" alt="Comando de normas" width="85%" />
+  <img src="docs/rules_command.png" alt="Comando de normas" width="85%" />
 </p>
 
 ### Comprobación de latencia
 
 <p align="center">
-  <img src="images/ping_command.png" alt="Comando de latencia" width="85%" />
+  <img src="docs/ping_command.png" alt="Comando de latencia" width="85%" />
 </p>
 
 ### Sistema de bienvenida
 
 <p align="center">
-  <img src="welcome_event.png" alt="Evento de bienvenida" width="85%" />
+  <img src="docs/welcome_event.png" alt="Evento de bienvenida" width="85%" />
 </p>
 
 ## Instalación y configuración
