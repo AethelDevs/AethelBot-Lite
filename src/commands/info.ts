@@ -15,6 +15,8 @@ export async function execute(
   interaction: ChatInputCommandInteraction,
 ): Promise<void> {
 
+  const { guild } = interaction;
+
   if (!interaction.memberPermissions?.has(PermissionFlagsBits.Administrator)) {
     await interaction.reply({
       content: "No tienes permiso para ejecutar este comando.",
@@ -23,8 +25,6 @@ export async function execute(
 
     return;
   }
-
-  const { guild } = interaction;
 
   if (!guild) {
     await interaction.reply({

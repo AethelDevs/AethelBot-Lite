@@ -1,5 +1,6 @@
 
 import {
+  ActivityType,
   type Client,
   Events,
   REST,
@@ -13,8 +14,27 @@ const config = loadConfig();
 
 export async function onReady(client: Client<true>): Promise<void> {
 
-    client.user.setActivity("Demostration | AethelDevs");
+  const activities = [
+    { name: "Demostration | AethelDevs", type: ActivityType.Playing },
+    { name: `Prefix ${config.prefix} or / | Live Demo`, type: ActivityType.Listening }
+  ];
+
+  let activitiesIndex = 0;
+
+  client.user.setStatus("idle");
+  client.user.setActivity(activities[activitiesIndex].name, {
+    type: activities[activitiesIndex].type
+  });
+
+  setInterval(() => {
+    activitiesIndex = (activitiesIndex + 1) % activities.length;
+
     client.user.setStatus("idle");
+    client.user.setActivity(activities[activitiesIndex].name, {
+      type: activities[activitiesIndex].type
+    });
+
+  }, 15_000);
 
   console.log("--------------------------------");
   console.log(`Bot: ${client.user.tag}`);

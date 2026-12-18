@@ -1,6 +1,7 @@
 export interface BotConfig {
   token: string;
   guildId: string;
+  prefix: string;
   verifiedRoleId: string;
   ticketStaffRoleId: string;
   ticketCategoryId?: string;
@@ -10,6 +11,7 @@ export interface BotConfig {
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): BotConfig {
   const token = env.DISCORD_TOKEN?.trim();
   const guildId = env.GUILD_ID?.trim();
+  const prefix = env.BOT_PREFIX?.trim();
   const verifiedRoleId = env.VERIFIED_ROLE_ID?.trim();
   const ticketStaffRoleId = env.TICKET_STAFF_ROLE_ID?.trim();
   const ticketCategoryId = env.TICKET_CATEGORY_ID?.trim() || undefined;
@@ -21,6 +23,10 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): BotConfig {
 
   if (!guildId) {
     throw new Error("Falta la variable de entorno obligatoria: GUILD_ID");
+  }
+
+  if (!prefix) {
+    throw new Error("Falta la variable de entorno: BOT_PREFIX");
   }
 
   if (!verifiedRoleId) {
@@ -38,6 +44,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): BotConfig {
   return {
     token,
     guildId,
+    prefix,
     verifiedRoleId,
     ticketStaffRoleId,
     ticketCategoryId,

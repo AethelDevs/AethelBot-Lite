@@ -7,8 +7,9 @@ import {
   buildVerificationEmbed,
   VERIFY_EMOJI,
 } from "../features/verification.js";
+import { loadConfig } from "../config.js";
 
-const PREFIX = "+";
+const config = await loadConfig();
 
 type PrefixCommand = {
   names: string[];
@@ -62,14 +63,18 @@ const prefixCommands: PrefixCommand[] = [
       const embed = new EmbedBuilder()
         .setColor(0x0f172a)
         .setTitle("📖 Comandos disponibles")
+        .setThumbnail(message.client.user.displayAvatarURL())
         .setDescription(
           available
             .map(
               (command) =>
-                `**${PREFIX}${command.names[0]}** · ${command.description}`,
+                `**${config.prefix}${command.names[0]}** · ${command.description}`,
             )
             .join("\n"),
         )
+        .setFooter({
+          text: `Tip: puedes utilizar / para ver todos mis SlashCommands...`
+        })
         .setTimestamp();
 
       await message.reply({ embeds: [embed] });
@@ -79,10 +84,10 @@ const prefixCommands: PrefixCommand[] = [
 
 export async function onMessageCreate(message: Message): Promise<void> {
   if (message.author.bot || !message.inGuild()) return;
-  if (!message.content.startsWith(PREFIX)) return;
+  if (!message.content.startsWith(config.prefix)) return;
 
   const [rawName, ...args] = message.content
-    .slice(PREFIX.length)
+    .slice(config.prefix.length)
     .trim()
     .split(/\s+/);
   const name = rawName?.toLowerCase();
@@ -105,7 +110,7 @@ export async function onMessageCreate(message: Message): Promise<void> {
       await message.delete().catch(() => null);
     }
   } catch (error) {
-    console.error(`Error ejecutando ${PREFIX}${name}:`, error);
+    console.error(`Error ejecutando ${config.prefix}${name}:`, error);
     await message.reply("Ocurrio un error al ejecutar este comando");
   }
 }
