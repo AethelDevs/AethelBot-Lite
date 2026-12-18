@@ -323,15 +323,11 @@ npm install
  <br />
  ID del servidor de Discord.
  <br />
- <br />
  ID del rol de Verificacion
- <br />
  <br />
  ID del rol de Staff encargado de la espuesta de tickets
  <br />
- <br />
   ID de la categoria donde van los tickets
- <br />
  <br />
   ID del rol de staff los +pendientes
  <br />
