@@ -323,6 +323,18 @@ npm install
  <br />
  ID del servidor de Discord.
  <br />
+ <br />
+ ID del rol de Verificacion
+ <br />
+ <br />
+ ID del rol de Staff encargado de la espuesta de tickets
+ <br />
+ <br />
+  ID de la categoria donde van los tickets
+ <br />
+ <br />
+  ID del rol de staff los +pendientes
+ <br />
  ID del rol que se asigna al verificarse (<code>VERIFIED_ROLE_ID</code>).
  <br /><br />
  <strong>Seguridad:</strong> el archivo <code>.env</code> contiene credenciales privadas. No debe incluirse en los commits ni publicarse en el repositorio.
