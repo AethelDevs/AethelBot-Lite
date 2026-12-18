@@ -70,15 +70,18 @@ src/
 ├── commands/
 │   ├── info.ts
 │   ├── ping.ts
-│   └── rules.ts
+│   ├── rules.ts
+│   └── verifycation.ts
 │
 ├── events/
 │   ├── onReady.ts
 │   ├── interactionCreate.ts
+│   ├── messageReactionAdd.ts
 │   └── guildMemberAdd.ts
 │
 ├── features/
-│   └── roles.ts (Por Inplementar)
+│   ├── roles.ts (Por Inplementar)
+│   └── verification.ts
 │
 ├── config.ts
 └── index.ts
@@ -175,6 +178,10 @@ export async function execute(
      <td align="center"><code>/rules</code></td>
      <td align="center">Presenta las normas del servidor.</td>
    </tr>
+   <tr>
+     <td align="center"><code>/verifycation</code></td>
+     <td align="center">Envía el panel de verificación por reacción.</td>
+   </tr>
  </tbody>
 </table>
 
@@ -203,6 +210,10 @@ export async function execute(
    <tr>
      <td align="center"><code>guildMemberAdd</code></td>
      <td align="center">Gestiona la entrada de nuevos miembros.</td>
+   </tr>
+   <tr>
+     <td align="center"><code>messageReactionAdd</code></td>
+     <td align="center">Asigna el rol de miembro al reaccionar en el panel de verificación.</td>
    </tr>
  </tbody>
 </table>
@@ -311,6 +322,8 @@ npm install
  Token de autenticación del bot.
  <br />
  ID del servidor de Discord.
+ <br />
+ ID del rol que se asigna al verificarse (<code>VERIFIED_ROLE_ID</code>).
  <br /><br />
  <strong>Seguridad:</strong> el archivo <code>.env</code> contiene credenciales privadas. No debe incluirse en los commits ni publicarse en el repositorio.
 </p>

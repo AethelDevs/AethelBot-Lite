@@ -6,23 +6,39 @@ describe("loadConfig", () => {
     const config = loadConfig({
       DISCORD_TOKEN: "test-token",
       GUILD_ID: "123456789",
+      VERIFIED_ROLE_ID: "987654321",
+      TICKET_STAFF_ROLE_ID: "555555555",
     });
 
     expect(config).toEqual({
       token: "test-token",
       guildId: "123456789",
+      verifiedRoleId: "987654321",
+      ticketStaffRoleId: "555555555",
     });
   });
 
   it("lanza un error si falta DISCORD_TOKEN", () => {
-    expect(() => loadConfig({ GUILD_ID: "123456789" })).toThrow(
+    expect(() => loadConfig({ GUILD_ID: "123456789", VERIFIED_ROLE_ID: "987654321", TICKET_STAFF_ROLE_ID: "555555555" })).toThrow(
       "DISCORD_TOKEN",
     );
   });
 
   it("lanza un error si falta GUILD_ID", () => {
-    expect(() => loadConfig({ DISCORD_TOKEN: "test-token" })).toThrow(
+    expect(() => loadConfig({ DISCORD_TOKEN: "test-token", VERIFIED_ROLE_ID: "987654321", TICKET_STAFF_ROLE_ID: "555555555" })).toThrow(
       "GUILD_ID",
     );
+  });
+
+  it("lanza un error si falta VERIFIED_ROLE_ID", () => {
+    expect(() =>
+      loadConfig({ DISCORD_TOKEN: "test-token", GUILD_ID: "123456789", TICKET_STAFF_ROLE_ID: "555555555" }),
+    ).toThrow("VERIFIED_ROLE_ID");
+  });
+
+  it("lanza un error si falta TICKET_STAFF_ROLE_ID", () => {
+    expect(() =>
+      loadConfig({ DISCORD_TOKEN: "test-token", GUILD_ID: "123456789", VERIFIED_ROLE_ID: "987654321" }),
+    ).toThrow("TICKET_STAFF_ROLE_ID");
   });
 });

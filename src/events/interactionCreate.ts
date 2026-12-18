@@ -1,4 +1,3 @@
-
 import {
   type ChatInputCommandInteraction,
   type Interaction,
@@ -14,6 +13,11 @@ import {
   handleRoleButton,
   ROLE_BUTTON_PREFIX,
 } from "../features/roles.js";
+import {
+  handleTicketButton,
+  TICKET_CLOSE_ID,
+  TICKET_OPEN_ID,
+} from "../features/tickets.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -132,6 +136,30 @@ export async function onInteractionCreate(
           content: "No se pudo procesar esta interacción.",
           flags: MessageFlags.Ephemeral,
         });
+      }
+    }
+  }
+
+  // Botones de tickets.
+  if (
+    interaction.isButton() &&
+    (interaction.customId === TICKET_OPEN_ID ||
+      interaction.customId === TICKET_CLOSE_ID)
+  ) {
+    try {
+      await handleTicketButton(interaction);
+    } catch (error) {
+      console.error("Error procesando boton de ticket:", error);
+
+      const payload = {
+        content: "No se pudo procesar esta interaccion",
+        flags: MessageFlags.Ephemeral,
+      } as const;
+
+      if (interaction.deferred || interaction.replied) {
+        await interaction.followUp(payload);
+      } else {
+        await interaction.reply(payload);
       }
     }
   }
